@@ -18,7 +18,7 @@ One funny name for a band made of robots, plus a few words on its hit song. The 
 
 ## How it was chosen
 
-Thirteen original candidates were drafted by hand and scored against the judge's brief (band name + hit song, first-read laugh, song line adding a second laugh that fits, sounds like a real band, few words). The winner scored 48/50; the next best, "The Terms and Conditions", scored 45. A second revision pass tightened the winner from "has been number one for three years" to "has topped the charts for three years" — band-native language, same paradox, fewer words.
+Fourteen original candidates were drafted by hand and scored against the judge's brief (band name + hit song, first-read laugh, song line adding a second laugh that fits, sounds like a real band, few words). The winner scored 48/50; its own first draft, kept as a scored candidate, scored 47. A second revision pass tightened the winner from "has been number one for three years" to "has topped the charts for three years" — band-native language, same paradox, fewer words.
 
 ## Run it
 

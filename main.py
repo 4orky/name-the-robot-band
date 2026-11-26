@@ -27,6 +27,16 @@
 # tried and rejected — softer landing, more words, same joke.
 
 CANDIDATES = [
+    # score: name 10, laugh 10, song-fit 10, real-band 9, brevity 8 = 47
+    # First draft of the winner, kept as a scored candidate so the
+    # revision is a real comparison, not a claim: "has been number one
+    # for three years" says the same thing as the winner's "has topped
+    # the charts for three years", but in plainer language and one
+    # beat longer. The revision wins on brevity and on sounding like
+    # a band, and nothing else changes.
+    ("The Buffering — hit single 'Loading…' has been number one for "
+     "three years. Nobody has heard it yet.",
+     47),
     # score: name 10, laugh 10, song-fit 10, real-band 9, brevity 9 = 48
     # The paradox is the whole joke and it lands twice: a band called
     # The Buffering whose hit is called "Loading…", number one for
